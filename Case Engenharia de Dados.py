@@ -157,4 +157,5 @@ produto_mais_vendido.to_csv("Silver/produto_mais_vendido.txt", index=False, sep=
 marca_mais_vendida.to_csv("Silver/marca_mais_vendida.txt", index=False, sep="\t")
 valor_mensal.to_csv("Silver/valor_mensal.txt", index=False, sep="\t")
 
-print("Arquivos salvos na camada Silver ✅")
+print("Arquivos salvos na camada Silver")
+
